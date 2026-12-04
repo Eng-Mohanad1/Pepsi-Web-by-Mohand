@@ -3,7 +3,7 @@
 A clean, responsive promotional landing page for Pepsi products built with HTML & CSS.
 
 ## 🔗 Live Demo
-[View Demo](https://your-username.github.io/pepsi-landing-page/) ← *(Replace with your live link)*
+[View Demo](https://eng-mohanad1.github.io/Pepsi-Web-by-Mohand/) ← 
 
 ## ✨ Features
 - Responsive design (mobile & desktop)
